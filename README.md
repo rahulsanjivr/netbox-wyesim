@@ -1,13 +1,13 @@
 # `netbox-wyesim`
 
-Thin, read-only **NetBox v4.5–v4.8+** plugin integrating the deterministic 3-phase power failover and CSP phase-balance simulator [`wyesim`](https://github.com/rahulsanjiv-r/wyesim) directly into Rack, PowerPanel, and Site detail views.
+Thin, read-only **NetBox v4.5–v4.8+** plugin integrating the deterministic 3-phase power failover and CSP phase-balance simulator [`wyesim`](https://github.com/rahulsanjivr/wyesim) directly into Rack, PowerPanel, and Site detail views.
 
 > **Engineering & Legal Disclaimer:** `wyesim` and `netbox-wyesim` are pre-commissioning electrical planning and capacity modeling tools for informational purposes only. They do **not** constitute certified electrical engineering advice, stamped drawings, or code-compliance verification. All physical data center power changes must be reviewed and approved by a licensed Professional Engineer (PE) or Authority Having Jurisdiction (AHJ).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulsanjiv-r/netbox-wyesim/v2.0.0/docs/images/rack-power-failover-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulsanjiv-r/netbox-wyesim/v2.0.0/docs/images/rack-power-failover-light.png">
-  <img alt="netbox-wyesim Power Failover tab on a NetBox Rack showing 3-phase N-1 breaker trip, 42U heatmap, and proposed auto-balance patching diff" src="https://raw.githubusercontent.com/rahulsanjiv-r/netbox-wyesim/v2.0.0/docs/images/rack-power-failover-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulsanjivr/netbox-wyesim/v2.0.0/docs/images/rack-power-failover-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulsanjivr/netbox-wyesim/v2.0.0/docs/images/rack-power-failover-light.png">
+  <img alt="netbox-wyesim Power Failover tab on a NetBox Rack showing 3-phase N-1 breaker trip, 42U heatmap, and proposed auto-balance patching diff" src="https://raw.githubusercontent.com/rahulsanjivr/netbox-wyesim/v2.0.0/docs/images/rack-power-failover-light.png">
 </picture>
 
 ## Key Guarantees
@@ -22,11 +22,11 @@ Thin, read-only **NetBox v4.5–v4.8+** plugin integrating the deterministic 3-p
 ### Standard (`pip` / `uv`)
 Install directly from GitHub (available before PyPI publication):
 ```bash
-pip install "git+https://github.com/rahulsanjiv-r/netbox-wyesim.git@v2.0.0"
+pip install "git+https://github.com/rahulsanjivr/netbox-wyesim.git@v2.0.0"
 ```
 Or install the prebuilt wheel from GitHub Releases:
 ```bash
-pip install https://github.com/rahulsanjiv-r/netbox-wyesim/releases/download/v2.0.0/netbox_wyesim-2.0.0-py3-none-any.whl
+pip install https://github.com/rahulsanjivr/netbox-wyesim/releases/download/v2.0.0/netbox_wyesim-2.0.0-py3-none-any.whl
 ```
 Once published to PyPI:
 ```bash

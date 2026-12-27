@@ -1,11 +1,11 @@
 netbox-wyesim (WyeSim NetBox Plugin)
-Copyright 2026 Rahul Sanjiv R (rahulsanjiv-r)
+Copyright 2026 Rahul Sanjiv R (rahulsanjivr)
 
-This product includes software developed by Rahul Sanjiv R (https://github.com/rahulsanjiv-r/netbox-wyesim),
+This product includes software developed by Rahul Sanjiv R (https://github.com/rahulsanjivr/netbox-wyesim),
 licensed under the Apache License, Version 2.0 (see LICENSE).
 
-This plugin bundles assets derived from WyeSim (https://github.com/rahulsanjiv-r/wyesim),
-also Copyright 2026 Rahul Sanjiv R (rahulsanjiv-r) and licensed under Apache-2.0.
+This plugin bundles assets derived from WyeSim (https://github.com/rahulsanjivr/wyesim),
+also Copyright 2026 Rahul Sanjiv R (rahulsanjivr) and licensed under Apache-2.0.
 Bundled vendor PDU profile metadata in netbox_wyesim/data/pdu_profiles.json originates
 from wyesim/catalog/ and is licensed under CDLA-Permissive-2.0.
 

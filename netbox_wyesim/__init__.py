@@ -13,7 +13,7 @@ class WyesimConfig(PluginConfig):
         "pre-change validation powered by @wyesim/core."
     )
     version = __version__
-    author = "rahulsanjiv-r"
+    author = "rahulsanjivr"
     base_url = "wyesim"
     min_version = "4.5.0"
     max_version = "4.99.0"

@@ -10,7 +10,7 @@ readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.12"
-authors = [{ name = "rahulsanjiv-r" }]
+authors = [{ name = "rahulsanjivr" }]
 keywords = ["netbox", "netbox-plugin", "dcim", "power", "3-phase", "wyesim", "failover"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -22,9 +22,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/rahulsanjiv-r/wyesim"
-Documentation = "https://github.com/rahulsanjiv-r/netbox-wyesim"
-Source = "https://github.com/rahulsanjiv-r/netbox-wyesim"
+Homepage = "https://github.com/rahulsanjivr/wyesim"
+Documentation = "https://github.com/rahulsanjivr/netbox-wyesim"
+Source = "https://github.com/rahulsanjivr/netbox-wyesim"
 
 [project.optional-dependencies]
 dev = [

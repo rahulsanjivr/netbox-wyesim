@@ -23,7 +23,7 @@ jobs:
         run: pip install -e ".[dev]"
       - name: Checkout wyesim core for cross-language contract tests
         run: |
-          git clone --depth 1 https://github.com/rahulsanjiv-r/wyesim.git /tmp/wyesim
+          git clone --depth 1 https://github.com/rahulsanjivr/wyesim.git /tmp/wyesim
           npm ci --prefix /tmp/wyesim
       - name: Lint (ruff)
         run: ruff check netbox_wyesim tests
